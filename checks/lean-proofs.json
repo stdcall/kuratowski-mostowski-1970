@@ -1,0 +1,114 @@
+[
+  {
+    "file": "checks/lean/SetTheory/Elementary.lean",
+    "declarations": [
+      "SetTheory.inclusion_equivalences",
+      "SetTheory.ordered_pair_eq_iff",
+      "SetTheory.finite_split_criterion",
+      "SetTheory.unique_default"
+    ],
+    "book": "Гл. I, § 3, (5), и § 7, (II). Гл. II, § 3, теорема 4 и вывод выделения из замены.",
+    "limitations": "Подмножества фиксированного типа. Критерий разбиения проверен для конечной мощности n. Для выделения проверена однозначность построенного отношения при разрешимом предикате. Упорядоченная пара представлена семейством {{a}, {a, b}}.",
+    "passages": [
+      "eq-inclusion-union-intersection",
+      "th-ordered-pair-uniqueness",
+      "eq-elimination-single-set",
+      "sec-elementary-axiom-consequences"
+    ],
+    "required_olean": [
+      "Mathlib/Data/Set/Insert.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/Pairing.lean",
+    "declarations": [
+      "SetTheory.diagonalCode_bijective"
+    ],
+    "book": "Глава III, § 3, теорема 1.",
+    "limitations": "Формула слагаемого x соответствует принятому в книге порядку на диагонали. Доказаны инъективность и сюръективность на натуральные числа с нулём.",
+    "passages": [
+      "thm-pairing-bijection",
+      "eq-pairing-injective"
+    ],
+    "required_olean": [
+      "Mathlib/Data/Nat/Choose/Basic.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/FiniteRestrictions.lean",
+    "declarations": [
+      "SetTheory.finite_restrictions_counterexample"
+    ],
+    "book": "Глава III, § 5, упражнение 3.",
+    "limitations": "Доказан контрпример к печатным условиям a) и b) на отношениях между натуральными числами. Рассматривается семейство пустого отношения и всех отношений с одной диагональной парой.",
+    "passages": [
+      "ex-konig-relations"
+    ],
+    "required_olean": [
+      "Mathlib/Data/Set/Insert.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/OrderedSum.lean",
+    "declarations": [
+      "SetTheory.ordered_sum_gap"
+    ],
+    "book": "Глава VI, § 2, упражнение 8.",
+    "limitations": "Доказано существование собственного сечения без общей точки в упорядоченной сумме двух непустых линейных порядков, если у первого нет наибольшего элемента, а у второго нет наименьшего. В частности, это применимо к двум копиям вещественной прямой.",
+    "passages": [
+      "ex-continuous-ordered-sum"
+    ],
+    "required_olean": [
+      "Mathlib/Data/Sum/Order.olean",
+      "Mathlib/Order/Bounds/Basic.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/OrdinalFixedPoint.lean",
+    "declarations": [
+      "SetTheory.double_fixed_outside_powers"
+    ],
+    "book": "Глава VII, § 6, абзац о критических числах умножения.",
+    "limitations": "Для основания 2 доказана неподвижность ординала ω·3 и исключены все показатели ω+σ.",
+    "passages": [
+      "pg-multiplication-fixed-points"
+    ],
+    "required_olean": [
+      "Mathlib/SetTheory/Ordinal/Principal.olean",
+      "Mathlib/Tactic/NormNum.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/SuslinOperation.lean",
+    "declarations": [
+      "SetTheory.empty_prefix_obstructs_union",
+      "SetTheory.positive_prefix_realizes_union"
+    ],
+    "book": "Глава X, § 1, формула (1), и § 2, теорема 2.",
+    "limitations": "Семейство состоит из двух одноточечных подмножеств двухточечного множества. Рассмотрены все схемы и все бесконечные ветви для исходной операции. Для исправленной построена схема, результатом которой служит объединение обеих одноточечных частей.",
+    "passages": [
+      "sec-suslin-operation",
+      "sec-suslin-families"
+    ],
+    "required_olean": [
+      "Mathlib/Data/Set/Insert.olean",
+      "Mathlib/Data/List/OfFn.olean"
+    ]
+  },
+  {
+    "file": "checks/lean/SetTheory/IsekiClosure.lean",
+    "declarations": ["SetTheory.iseki_closure_identity"],
+    "book": "Глава I, § 8, упражнение 6 (Исеки).",
+    "limitations": "Для произвольной операции над подмножествами одного множества доказана эквивалентность тождества Исеки сохранению объединений, идемпотентности и экстенсивности. Аксиома о замыкании пустого множества не используется.",
+    "passages": ["ex-iseki-closure", "eq-closure-union", "eq-closure-idempotence", "eq-closure-extensivity"],
+    "required_olean": ["Mathlib/Data/Set/Insert.olean"]
+  },
+  {
+    "file": "checks/lean/SetTheory/FirstOccurrences.lean",
+    "declarations": ["SetTheory.first_occurrences_bijective"],
+    "book": "Глава X, § 9, доказательство следствия 6.",
+    "limitations": "Для произвольной последовательности доказана биективность отображения первых вхождений выбранных значений на множество этих значений. Применение к решету использует ненулевые коды. Борелевость и утверждение о невыразимости в арифметике здесь не формализованы.",
+    "passages": ["cor-well-order-not-arithmetically-definable"],
+    "required_olean": ["Mathlib/Data/Set/Image.olean", "Mathlib/Data/Nat/Find.olean"]
+  }
+]

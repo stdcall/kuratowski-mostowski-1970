@@ -1,0 +1,55 @@
+{
+  "entry": "content/main.typ",
+  "output": "build/kuratowski-mostowski-1970.pdf",
+  "stage": "final",
+  "corrections_entry": "content/corrections.typ",
+  "corrections_output": "build/kuratowski-mostowski-1970.corrections.pdf",
+  "font_paths": [
+    "assets/fonts"
+  ],
+  "format_sources": [
+    "content"
+  ],
+  "pdf_navigation": {
+    "outline_left": 0
+  },
+  "tool_versions": {
+    "typst": "0.15.1",
+    "typstyle": "0.15.3",
+    "tinymist": "0.15.8"
+  },
+  "linux_tools": {
+    "typst": {
+      "url": "https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c",
+      "archive": true
+    },
+    "typstyle": {
+      "url": "https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-unknown-linux-gnu",
+      "sha256": "e605da8ac55815bd343596210211994af02b54069bfd306f71d07c16542f74c2"
+    },
+    "tinymist": {
+      "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.8/tinymist-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "2428932e8d8b593ebc1ac4eed41fb9d3584166e1044bbcdef740b7296c348295",
+      "archive": true
+    }
+  },
+  "prose": {
+    "checker": "vale",
+    "header_band": 52
+  },
+  "bookmark_titles": {
+    "1. Отображение множества N × N на N.": "1. Отображение множества N × N на N",
+    "2. Отображение множества Nn+1 на N.": "2. Отображение множества Nⁿ⁺¹ на N",
+    "3. Отображение множества всех конечных последовательностей натуральных чисел на N.": "3. Отображение множества всех конечных последовательностей натуральных чисел на N",
+    "4. Отображение множества Nn+1 × Nn+1 на Nn+1 и NN × NN на NN.": "4. Отображение множества Nⁿ⁺¹ × Nⁿ⁺¹ на Nⁿ⁺¹ и Nᴺ × Nᴺ на Nᴺ",
+    "5. Отображение множества NN на (NN)N.": "5. Отображение множества Nᴺ на (Nᴺ)ᴺ",
+    "Тип ω.": "Тип ω",
+    "Тип η.": "Тип η",
+    "Тип λ.": "Тип λ",
+    "§ 6. Свойства чисел a и c": "§ 6. Свойства чисел 𝔞 и 𝔠",
+    "§ 1. Порядковые числа мощности a": "§ 1. Порядковые числа мощности 𝔞",
+    "§ 2. Кардинальное число א(m). Функция Хартогса": "§ 2. Кардинальное число ℵ(𝔪). Функция Хартогса",
+    "§ 2. Семейство A(R)": "§ 2. Семейство A(𝐑)"
+  }
+}
