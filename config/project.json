@@ -16,7 +16,7 @@
   "tool_versions": {
     "typst": "0.15.1",
     "typstyle": "0.15.3",
-    "tinymist": "0.15.8"
+    "tinymist": "0.15.12"
   },
   "linux_tools": {
     "typst": {
@@ -29,8 +29,8 @@
       "sha256": "e605da8ac55815bd343596210211994af02b54069bfd306f71d07c16542f74c2"
     },
     "tinymist": {
-      "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.8/tinymist-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "2428932e8d8b593ebc1ac4eed41fb9d3584166e1044bbcdef740b7296c348295",
+      "url": "https://github.com/Myriad-Dreamin/tinymist/releases/download/v0.15.12/tinymist-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "95f98715f2bc3ecff528124dd691db074c15de1fe0ed2dfa8be43dda6dbbb967",
       "archive": true
     }
   },
